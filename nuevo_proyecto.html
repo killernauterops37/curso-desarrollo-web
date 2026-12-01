@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"></head>
+<body>
+  <form action="insertar_proyecto.php" method="POST">
+    <input type="text" name="nombre_proyecto" placeholder="Nombre del proyecto">
+    <select name="id_estado_proyecto">
+      <option value="1">Pendiente</option>
+      <option value="2">En curso</option>
+      <option value="3">Terminado</option>
+    </select>
+    <select name="id_encargado">
+      <option value="1">Ana Rojas</option>
+      <option value="2">Luis Muñoz</option>
+      <option value="3">Marta Pérez</option>
+    </select>
+    <input type="date" name="fecha_inicio">
+    <select name="id_empresa">
+      <option value="1">Constructora Andes</option>
+      <option value="2">Viña del Sur</option>
+      <option value="3">TecnoChile</option>
+    </select>
+    <select name="prioridad">
+      <option value="Alta">Alta</option>
+      <option value="Media">Media</option>
+      <option value="Baja">Baja</option>
+    </select>
+    <button type="submit">Guardar</button>
+  </form>
+</body>
+</html>

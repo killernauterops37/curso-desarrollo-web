@@ -3,14 +3,16 @@ require "conectar.php";
 
 
 $prioridad = $_POST['prioridad'];
+$id_empresa = $_POST['id_empresa'];
 
 $sql = "SELECT p.nombre_proyecto, p.prioridad, em.nombre_empresa
         FROM proyectos p
         INNER JOIN empresas em ON p.id_empresa = em.id_empresa
-        WHERE p.prioridad = :prioridad";
+        WHERE p.prioridad = :prioridad AND p.id_empresa = :id_empresa";
 
 $stmt = $pdo->prepare($sql);
 $stmt->bindParam(":prioridad", $prioridad);
+$stmt->bindParam(":id_empresa", $id_empresa);
 $stmt->execute();
 
 $arreglo = ["data" => []];
